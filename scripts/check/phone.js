@@ -1,0 +1,11 @@
+const page = await browser.getPage("apt3d-phone");
+await page.setViewport({ width: 390, height: 844, deviceScaleFactor: 3, isMobile: true, hasTouch: true });
+await page.goto("http://localhost:8765/");
+await page.waitForFunction(() => document.querySelector('#boot')?.classList.contains('gone'), { timeout: 20000 });
+await new Promise(r => setTimeout(r, 1500));
+await page.shot({ name: "phone.jpg" });
+await page.click('#trayToggle'); await new Promise(r => setTimeout(r, 300));
+await page.shot({ name: "phone-tray.jpg" });
+const t0 = await page.evaluate(() => ({ f: __apt.perf.frames, t: performance.now() }));
+await new Promise(r => setTimeout(r, 2000));
+console.log(JSON.stringify(await page.evaluate(t0 => ({ fps: (__apt.perf.frames - t0.f) / ((performance.now() - t0.t) / 1000), cpuMs: __apt.perf.ms / __apt.perf.frames }), t0)));

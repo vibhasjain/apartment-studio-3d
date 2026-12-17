@@ -1,0 +1,10 @@
+const page = await browser.getPage("apt3d");
+await page.setViewport({ width: 1440, height: 900 });
+await page.goto("http://localhost:8765/");
+await page.waitForFunction(() => document.querySelector('#boot')?.classList.contains('gone'), { timeout: 20000 });
+await new Promise(r => setTimeout(r, 2000));
+await page.shot({ name: "doll.jpg" });
+await page.keyboard.press("2");
+await new Promise(r => setTimeout(r, 1000));
+await page.shot({ name: "walk.jpg" });
+await page.keyboard.press("1");
