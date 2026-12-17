@@ -2,7 +2,9 @@
 
 A walkable, furnishable 3D apartment in the browser, built with three.js and no framework. Walk through it in first person (WASD, arrow keys, a thumbstick on phones, or tap the floor), switch between furniture layouts, rearrange pieces in the Redesign drawer, and tap things to make them work (cupboards, the fridge, taps, lamps, the TV, the extending dining table, the sofa bed).
 
-It's a starter pack: the scene here is a real two-bedroom apartment, measured and modelled at true size with no personal details, and it's meant to be **replaced with your own place**. Point a coding agent at this repo, give it your floor plan, photos and video, and it will rebuild the shell, fittings and furniture for your home. [`AGENTS.md`](AGENTS.md) is the playbook it follows.
+**Live demo: https://vibhasjain.github.io/apartment-studio-3d/**
+
+It’s a starter pack: the scene here is a real two-bedroom apartment, measured and modelled at true size with no personal details, and it's meant to be **replaced with your own place**. Point a coding agent at this repo, give it your floor plan, photos and video, and it will rebuild the shell, fittings and furniture for your home. [`AGENTS.md`](AGENTS.md) is the playbook it follows.
 
 ![Desktop](docs/desktop.jpg)
 
